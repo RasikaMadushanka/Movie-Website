@@ -71,5 +71,14 @@ body{
   max-width: 150px;
   height: auto;
 }
+.mybtn:hover{
+    color: crimson;
+    animation: reverse;
+}
+.mylink:hover{
+    border: 2px solid #ccc;
+    background-color: black;
+    color: aliceblue;
+}
 
 
